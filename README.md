@@ -37,7 +37,7 @@ The project follows a microservice architecture:
 
 ### **Step 1: Clone the Repository**
 ```bash
-git clone [https://github.com/your-username/FinQuery.git](https://github.com/your-username/FinQuery.git)
+git clone [https://github.com/moslemamini/FinQuery.git](https://github.com/moslemamini/FinQuery.git)
 cd FinQuery
 ```
 
